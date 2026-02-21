@@ -9,6 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://meowsician.tech"),
   title: "Ashish Raj — Android & Backend Engineer",
   description:
     "Production-grade Android and backend engineer specializing in deterministic sync architecture, secure mobile systems, and enterprise-level workforce solutions.",
@@ -23,12 +24,16 @@ export const metadata: Metadata = {
     "Portfolio",
   ],
   authors: [{ name: "Ashish Raj" }],
+  alternates: {
+    canonical: "https://meowsician.tech",
+  },
   openGraph: {
     title: "Ashish Raj — Android & Backend Engineer",
     description:
       "Production-grade Android and backend engineer specializing in deterministic sync architecture, secure mobile systems, and enterprise-level workforce solutions.",
     type: "website",
     locale: "en_IN",
+    url: "https://meowsician.tech",
   },
   twitter: {
     card: "summary_large_image",
